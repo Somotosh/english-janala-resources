@@ -175,47 +175,42 @@
     object-cover object-center scale-90
     border-4 border-sky-400/50" />
 
-                <!-- Speaking Card -->
                 <div class="absolute left-0 top-[20%]
+        animate-float-slow hover:[animation-play-state:paused]
         rounded-xl border border-sky-300/40
         bg-white/20 p-3 text-white
-        shadow-xl backdrop-blur-xl">
-
+        shadow-xl backdrop-blur-xl transition">
                     <p class="text-xs">💬 Speaking Practice:</p>
                     <h3 class="font-bold">98% (Excellent!)</h3>
-
                 </div>
 
                 <!-- Vocabulary Card -->
                 <div class="absolute left-0 bottom-[20%]
+        animate-float-mid hover:[animation-play-state:paused]
         rounded-xl border border-white/20
         bg-white/20 p-3 text-white
-        backdrop-blur-xl">
-
+        backdrop-blur-xl transition">
                     <p class="text-xs">Daily Vocabulary:</p>
                     <h3 class="font-bold">Eloquent (adj.)</h3>
-                    <p class="text-xs">fluent & expressive</p>
-
+                    <p class="text-xs">fluent &amp; expressive</p>
                 </div>
 
                 <!-- Streak Card -->
                 <div class="absolute right-0 bottom-[30%]
+        animate-card-bounce hover:[animation-play-state:paused]
         rounded-xl border border-white/20
         bg-white/20 px-3 py-3
-        text-white backdrop-blur-xl">
-
+        text-white backdrop-blur-xl transition">
                     🔥 Streak: 12 Days
-
                 </div>
 
                 <!-- Grammar Card -->
                 <div class="absolute right-2 bottom-[12%]
+        animate-float-slow [animation-delay:1.4s] hover:[animation-play-state:paused]
         rounded-lg border border-white/20
         bg-white/20 px-3 py-2
-        text-sm text-white backdrop-blur-xl">
-
+        text-sm text-white backdrop-blur-xl transition">
                     Grammar Rules
-
                 </div>
 
             </div>
@@ -224,6 +219,170 @@
 
     </section>
 
+    <!-- smarts learning -->
+    <section>
+        <section id="features-section"
+            class="relative bg-gradient-to-b from-[#071324] via-[#0A192F] to-[#071324] text-white py-16 md:py-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+            <!-- Subtle Background Glow -->
+            <div
+                class="pointer-events-none absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[720px] h-[280px] bg-sky-500/10 blur-3xl rounded-full">
+            </div>
+
+            <div class="relative max-w-7xl mx-auto">
+                <!-- Section Header -->
+                <div class="text-center max-w-2xl mx-auto mb-12 md:mb-16">
+                    <span
+                        class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/30 text-sky-400 text-xs font-semibold tracking-wider uppercase">
+                        <i class="fa-solid fa-sparkles"></i>
+                        Why Learn With Us
+                    </span>
+                    <h2 class="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white">
+                        The Smartest Way to <span class="text-sky-400">Master English</span>
+                    </h2>
+                    <p class="mt-3 text-sm sm:text-base text-slate-400 leading-relaxed">
+                        Learn through scientifically proven methods, bite-sized lessons, and interactive daily practice
+                        designed for fluency.
+                    </p>
+                </div>
+
+                <!-- 4-Card Features Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <!-- Card 1: Real-Life Speaking -->
+                    <article
+                        class="flex flex-col justify-between rounded-2xl bg-white/[0.04] border border-sky-400/30 p-6 backdrop-blur-sm hover:border-sky-400 hover:shadow-[0_0_25px_rgba(56,189,248,0.18)] transition">
+                        <div class="text-center">
+                            <div
+                                class="mx-auto w-14 h-14 rounded-xl bg-sky-500/10 border border-sky-400/30 flex items-center justify-center text-sky-400 text-2xl">
+                                <i class="fa-solid fa-microphone-lines"></i>
+                            </div>
+                            <p class="mt-4 text-xs font-medium text-slate-400">Spoken English Practice</p>
+                            <h3 class="mt-1 text-lg font-bold text-white">Real-Life Speaking</h3>
+                            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+                                Practice natural everyday conversations with audio interactive tools and real-time
+                                pronunciation prompts.
+                            </p>
+                        </div>
+                        <div class="mt-6 flex justify-center">
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/25 text-sky-300 text-xs font-medium">
+                                <i class="fa-solid fa-comments text-sky-400"></i>
+                                Active Learning
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- Card 2: Gamified Quizzes -->
+                    <article
+                        class="flex flex-col justify-between rounded-2xl bg-white/[0.04] border border-sky-400/30 p-6 backdrop-blur-sm hover:border-sky-400 hover:shadow-[0_0_25px_rgba(56,189,248,0.18)] transition">
+                        <div class="text-center">
+                            <div
+                                class="mx-auto w-14 h-14 rounded-xl bg-sky-500/10 border border-sky-400/30 flex items-center justify-center text-sky-400 text-2xl">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+                            <p class="mt-4 text-xs font-medium text-slate-400">Interactive Daily Quizzes</p>
+                            <h3 class="mt-1 text-lg font-bold text-white">Gamified Quizzes</h3>
+                            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+                                Test your grammar, vocabulary, and listening with interactive daily quizzes that keep
+                                you engaged.
+                            </p>
+                        </div>
+                        <div class="mt-6 flex justify-center">
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/25 text-sky-300 text-xs font-medium">
+                                <i class="fa-solid fa-award text-amber-400"></i>
+                                100+ Topics
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- Card 3: AI Speech Analysis -->
+                    <article
+                        class="flex flex-col justify-between rounded-2xl bg-white/[0.04] border border-sky-400/30 p-6 backdrop-blur-sm hover:border-sky-400 hover:shadow-[0_0_25px_rgba(56,189,248,0.18)] transition">
+                        <div class="text-center">
+                            <div
+                                class="mx-auto w-14 h-14 rounded-xl bg-sky-500/10 border border-sky-400/30 flex items-center justify-center text-sky-400 text-2xl">
+                                <i class="fa-solid fa-wave-square"></i>
+                            </div>
+                            <p class="mt-4 text-xs font-medium text-slate-400">AI Pronunciation Feedback</p>
+                            <h3 class="mt-1 text-lg font-bold text-white">AI Speech Analysis</h3>
+                            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+                                Instant accent and pronunciation feedback powered by AI to sound like a natural speaker.
+                            </p>
+                        </div>
+                        <div class="mt-6 flex justify-center">
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/25 text-sky-300 text-xs font-medium">
+                                <i class="fa-solid fa-bolt text-sky-400"></i>
+                                Real-time Feedback
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- Card 4: Daily Streak Rewards (Highlighted) -->
+                    <article
+                        class="flex flex-col justify-between rounded-2xl bg-sky-500/[0.07] border border-sky-400/80 p-6 backdrop-blur-md shadow-[0_0_30px_rgba(56,189,248,0.22)] hover:shadow-[0_0_40px_rgba(56,189,248,0.35)] transition">
+                        <div class="text-center">
+                            <div
+                                class="mx-auto w-14 h-14 rounded-xl bg-amber-500/15 border border-sky-400/40 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-fire-flame-curved text-orange-400"></i>
+                            </div>
+                            <p class="mt-4 text-xs font-medium text-sky-300">Daily Streak &amp; Rewards</p>
+                            <h3 class="mt-1 text-lg font-bold text-white">Daily Streak Rewards</h3>
+                            <p class="mt-3 text-sm text-slate-200 leading-relaxed">
+                                Build a lasting daily habit with interactive streak trackers, certificates, and
+                                leaderboard rewards.
+                            </p>
+                        </div>
+                        <div class="mt-6 flex justify-center">
+                            <span
+                                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sky-400/15 border border-sky-400/40 text-sky-200 text-xs font-semibold">
+                                <i class="fa-solid fa-fire text-orange-400"></i>
+                                Stay Motivated
+                            </span>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- How It Works 3-Step Progression Banner -->
+                <div class="mt-14 pt-10 border-t border-white/10 text-center">
+                    <p class="text-xs font-semibold tracking-widest uppercase text-sky-400 mb-8">
+                        How It Works • 3-Step Progression
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 items-center gap-6 md:gap-4 relative">
+                        <!-- Step 1 -->
+                        <div class="rounded-xl bg-white/[0.03] border border-white/10 px-5 py-4">
+                            <h4 class="text-sm sm:text-base font-semibold text-white">1. Take a 5-Min Assessment</h4>
+                            <p class="mt-1 text-xs sm:text-sm text-slate-400">Find your level instantly.</p>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="rounded-xl bg-white/[0.03] border border-sky-400/30 px-5 py-4 md:relative">
+                            <span
+                                class="hidden md:flex items-center justify-center w-7 h-7 rounded-full bg-[#0A192F] border border-sky-400/50 text-sky-400 text-xs absolute -left-5 top-1/2 -translate-y-1/2">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                            <h4 class="text-sm sm:text-base font-semibold text-white">2. Practice 15 Mins Daily</h4>
+                            <p class="mt-1 text-xs sm:text-sm text-slate-400">Bite-sized grammar, speech &amp; words.
+                            </p>
+                            <span
+                                class="hidden md:flex items-center justify-center w-7 h-7 rounded-full bg-[#0A192F] border border-sky-400/50 text-sky-400 text-xs absolute -right-5 top-1/2 -translate-y-1/2">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="rounded-xl bg-white/[0.03] border border-white/10 px-5 py-4">
+                            <h4 class="text-sm sm:text-base font-semibold text-white">3. Speak with Confidence</h4>
+                            <p class="mt-1 text-xs sm:text-sm text-slate-400">Track fluency and earn badges.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
 
     <!-- sutnds  -->
     <section id="testimonials-section"

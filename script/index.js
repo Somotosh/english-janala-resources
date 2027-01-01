@@ -53,7 +53,7 @@ const displayWorldDeltails = (word) => {
     console.log(word)
     const deltailsBox = document.getElementById("deltails-container")
     deltailsBox.innerHTML = `
-                <div>
+                <div >
                     <h2 class="text-2xl font-bold">${word.word} (<i class="fa-solid fa-microphone-lines"></i>:${word.pronunciation})</h2>
                 </div>
                 <div>
@@ -77,7 +77,7 @@ const displayLavleWorld = (words) => {
     wordsCoantainer.innerHTML = ""
 
     if (words.length == 0) {
-        wordsCoantainer.innerHTML = ` <div class="text-center col-span-full py-10 space-y-6">
+        wordsCoantainer.innerHTML = ` <div class="text-center col-span-full py-10 space-y-6 ">
         <img class="mx-auto" src="./assets/alert-error.png" alt="">
             <p class="font-bangla text-xl font-medium text-gray-400">এই Lesson এ এখনো কোন Vocabulary যুক্ত করা হয়নি।</p>
             <h2 class="font-bangla font-bold text-4xl ">নেক্সট Lesson এ যান</h2>
